@@ -4,6 +4,14 @@
 
 Le script va chercher les données tout seul sur Internet (API), construit une page A4 pour chaque festival dans QGIS et l'exporte en PDF.
 
+## La vidéo
+
+[![Regarder le tutoriel sur YouTube](https://img.youtube.com/vi/5M-GE1-qwq0/hqdefault.jpg)](https://youtu.be/5M-GE1-qwq0)
+
+Le tutoriel complet sur YouTube : https://youtu.be/5M-GE1-qwq0
+
+## Exemple : la carte de Musilac
+
 ![Carte de Musilac](apercu/musilac.png)
 
 ## Contenu du dépôt
