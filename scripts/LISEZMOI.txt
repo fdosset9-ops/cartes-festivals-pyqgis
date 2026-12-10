@@ -1,0 +1,28 @@
+CARTES AUTOMATIQUES DES FESTIVALS - VERSION EN ÉTAPES
+=====================================================
+
+1. Copier ce dossier « scripts_festivals » dans Documents
+   (sinon : écrire son chemin dans DOSSIER_SCRIPTS en haut de chaque étape).
+2. Dans 00_outils.py, vérifier les PARAMÈTRES : repExport (dossier de sortie),
+   repLogos, FESTIVALS_CIBLES, FESTIVAL_DEMO, ECHELLE…
+3. Dans QGIS : Extensions > Console Python > Afficher l'éditeur,
+   ouvrir les fichiers et les exécuter DANS L'ORDRE, dans la même session :
+
+   étape                  ce qu'elle fait                       page « Étape N » (Projet > Mises en page)
+   01_api.py              données ministère, IGN, geo.api       1 - Les données : la France, base + sélection
+   02_couleurs.py         fond, styles, habillage BD TOPO       2 - Carte et légende (festival de démo)
+   03_logos.py            logos en noir + flèche du nord        3 - En-tête et habillage : titre, logos, nord, échelle
+   04_wikipedia.py        article du festival de démo           4 - Wikipédia : le résumé dans la colonne de droite
+   05_photo.py            photo + logo du festival de démo      5 - Photo et logo
+   06_infos.py            fiche du festival de démo             6 - Fiche et situation : la page est complète
+   07_automatisation.py   les étapes 4 à 6 pour TOUS            7 - Tous les festivals : la série sur la France
+   08_mise_en_page.py     une page A4 par festival + PDF        8 - Page finale (+ une mise en page par festival)
+
+   tout_lancer.py enchaîne les 8 étapes d'un coup.
+
+Les pages d'étape sont aussi enregistrées en images PNG dans repExport/_etapes
+Chaque page d'étape est « figée » : ce que font
+les étapes suivantes ne la modifie pas. Pour ne pas les créer : PAGES_ETAPES = False.
+
+Si une étape est lancée trop tôt, un message dit laquelle lancer avant.
+Pour tout recommencer proprement : relancer à partir de 01_api.py.
